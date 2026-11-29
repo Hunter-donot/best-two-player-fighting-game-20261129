@@ -1,10 +1,14 @@
 # STORMBREAK DUEL
 
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/Hunter-donot/best-two-player-fighting-game-20261129/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/Hunter-donot/best-two-player-fighting-game-20261129/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+
 A two-player fighting game in one arena, on one keyboard. VOLT, the fast
 Storm Striker in blue, faces BRUTE, the heavy Mountain Fist in red — best of
 3 rounds, 60 seconds each, under a sunset sky in the Stormbreak Arena.
 
-Built for the make.fun bounty: https://make.fun/bounty/best-two-player-fighting-game-20261129-1200
+Built for the [make.fun bounty](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200): "Make the best two-player fighting game".
 
 ## How to play
 
